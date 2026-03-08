@@ -1,0 +1,7 @@
+streamlit==1.43.2
+pymupdf==1.25.3
+openai==1.66.3
+requests==2.32.3
+python-dotenv==1.0.1
+pydantic==2.10.6
+pandas==2.2.3

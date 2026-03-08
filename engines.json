@@ -1,0 +1,23 @@
+{
+  "_comment": "说明：标准 JSON 不支持 // 注释。这里用 _comment 字段做注释，程序会忽略未知字段。",
+  "engines": [
+    {
+      "_comment": "OpenAI兼容网关示例：provider 可写 tongyi（内部按 openai 兼容协议调用）。",
+      "engine_id": "qwen3-0.6B",
+      "display_name": "通义千问（OpenAI兼容）",
+      "provider": "tongyi",
+      "base_url": "TONGYI_API_BASE_URL",
+      "model": "Qwen/Qwen3-0.6B",
+      "api_key_env": "TONGYI_API_KEY"
+    },
+    {
+      "_comment": "有道翻译原生签名接口：需要 appKey + appSecret。",
+      "engine_id": "youdao_mt",
+      "display_name": "有道翻译引擎",
+      "provider": "youdao",
+      "endpoint": "https://openapi.youdao.com/api",
+      "api_key_env": "YOUDAO_APP_KEY",
+      "api_secret_env": "YOUDAO_APP_SECRET"
+    }
+  ]
+}
