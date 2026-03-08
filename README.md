@@ -4,7 +4,7 @@
 [![Streamlit](https://img.shields.io/badge/Streamlit-1.43-red)](https://streamlit.io/)
 [![License](https://img.shields.io/badge/License-MIT-green)](LICENSE)
 
-![系统](doc\系统.png)
+![系统](doc/系统.png)
 
 ## 🎯 项目概述
 
