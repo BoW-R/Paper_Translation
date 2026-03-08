@@ -480,12 +480,6 @@ def translate_with_custom_api(text: str, req: TranslationRequest, cfg: EngineCon
 
 ---
 
-## 📄 许可证
-
-MIT License © 2024 BoW-R
-
----
-
 ## ✍️ 致谢
 
 感谢所有贡献者和用户的支持与反馈！
